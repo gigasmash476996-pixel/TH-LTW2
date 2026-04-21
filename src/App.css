@@ -1,0 +1,157 @@
+/* CÁC BIẾN DÙNG NHANH CHO THÀNH PHẦN BÊN DƯỚI */
+:root {
+  --primary: #4361ee;        /* Màu xanh dương */
+  --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);  /* Nền gradient */
+  --card-shadow: 0 10px 20px rgba(0,0,0,0.05);  /* Đổ bóng */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+}
+
+/* TRANG ĐĂNG NHẬP */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--bg-gradient); 
+  padding: 20px;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(15px);  /* Hiệu ứng mờ */
+  padding: 45px;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.login-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--primary); 
+  margin-bottom: 10px;
+}
+
+.login-header p {
+  color: #2d3436;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+/* Ô NHẬP LIỆU */
+.input-group input {
+  width: 100%;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border: 2px solid #edf2f7;
+  border-radius: 12px;
+  font-size: 16px;
+  transition: all 0.3s;
+  background-color: white;
+  border-color: #667eea;
+  color: #2d3436;
+}
+
+.input-group input:focus {
+  border-color: var(--primary);
+  outline: none;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(67, 97, 238, 0.1);  /* Hiệu ứng glow khi focus */
+}
+
+/* Form */
+.transaction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Nút đăng nhập */
+.btn-login-phone {
+  width: 100%;
+  padding: 15px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-login-phone:hover {
+  background: #3046c5;  /* Đậm hơn khi hover */
+  transform: scale(1.02);
+}
+
+/* Đường kẻ HOẶC */
+.divider {
+  margin: 25px 0;
+  position: relative;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.divider span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0 15px;
+  color: #2d3436;
+  font-size: 12px;
+}
+
+/* Nút Google */
+.btn-google {
+  width: 100%;
+  padding: 15px;
+  background: white;
+  color: #2d3436;
+  border: 2px solid #edf2f7;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-google:hover {
+  background: #f8f9fa;
+  border-color: #d1d8e0;
+}
+
+/* Link đăng ký */
+.register-link {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #636e72;
+}
+
+.register-link span {
+  color: var(--primary);
+  cursor: pointer;  /* Hiện bàn tay khi hover */
+  font-weight: 600;
+}
+
+.register-link span:hover {
+  text-decoration: underline;  /* Gạch chân khi hover */
+}
+
+.menu-item {
+    var(--primary);
+}
